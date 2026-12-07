@@ -1,0 +1,20 @@
+{
+  "name": "ceviche",
+  "package": "ceviche",
+  "version": "1.0.0",
+  "title": "مكتبة ceviche — مكتبة ceviche للغة APL للغة APL",
+  "description": "مكتبة ceviche للغة APL. كلمات عربية للغة APL تلف حزمة ceviche.",
+  "entry": "ceviche_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ceviche"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ceviche"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ceviche"
+}

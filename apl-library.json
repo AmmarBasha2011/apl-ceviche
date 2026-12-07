@@ -2,7 +2,7 @@
   "name": "ceviche",
   "package": "ceviche",
   "version": "1.0.0",
-  "title": "مكتبة ceviche — مكتبة ceviche للغة APL للغة APL",
+  "title": "مكتبة ceviche للغة APL",
   "description": "مكتبة ceviche للغة APL. كلمات عربية للغة APL تلف حزمة ceviche.",
   "entry": "ceviche_funcs.py",
   "license": "PSF-2.0",
